@@ -1,3 +1,5 @@
+**简体中文 | [English](README.en.md)**
+
 <a href="https://github.com/Fontaris/Fontaris/blob/main/sunset.png"><img src="https://raw.githubusercontent.com/Fontaris/Fontaris/main/sunset.webp" width="100%" alt="木桌上的水彩画，夕阳落在远山背后，一艘白帆驶过蓝色湖面"></a>
 
 ## 你好，我是 Fontaris
